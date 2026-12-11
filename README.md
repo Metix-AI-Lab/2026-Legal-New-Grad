@@ -1,20 +1,17 @@
 # Legal & Compliance new grad jobs
 
-[All job lists](https://github.com/Metix-AI-Lab/daily-job-lists) · [All new grad fields](https://github.com/Metix-AI-Lab/daily-job-lists/blob/main/new-grad/README.md)
+<a href="https://metix.ai/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://metix.ai/assets/img/metix-logo-white.png"><img src="https://metix.ai/assets/img/metix-logo.png" alt="Metix AI" width="150"></picture></a>
 
-**2026-12-11 UTC** · **4** postings in the last 7 days · 129/129 employer feeds refreshed.
+[All job lists](https://github.com/Metix-AI-Lab/daily-job-lists) · [Browse this career stage](https://github.com/Metix-AI-Lab/daily-job-lists/blob/main/new-grad/README.md) · [Selection rules](https://github.com/Metix-AI-Lab/daily-job-lists/blob/main/METHODOLOGY.md)
 
-United States and Canada. Includes graduate programs and roles labeled entry level, junior or level I. Check the experience requirements on the posting.
+**0 picks** · Employer publication dates **2026-12-09 to 2026-12-11 UTC** · Refreshed daily · Up to 3, one per employer.
 
-[Open the complete CSV (37 listed postings)](jobs.csv) · [Source coverage](https://github.com/Metix-AI-Lab/daily-job-lists/blob/main/coverage.md)
+US and Canada. Open the job title to apply directly with the employer.
 
-## Jobs posted 2026-12-05 to 2026-12-11
+No qualifying picks for these dates. Check back after the next daily refresh.
 
-| Company | Job title | Location | Work model | Date posted |
-| --- | --- | --- | --- | --- |
-| [Carta](<https://job-boards.greenhouse.io/carta>) | [Junior Paralegal, Compliance](<https://job-boards.greenhouse.io/carta/jobs/8231365003>) | Hamilton, NJ / Seattle,WA | Not stated | 2026-12-10 |
-| [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [Prosecuting Attorney](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017300981>) | New York City, NY, United States | Not stated | 2026-12-08 |
-| [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [Agency Attorney 1](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017266466>) | New York City, NY, United States | Not stated | 2026-12-05 |
-| [↳](<https://careers.smartrecruiters.com/CityOfNewYork>) | [Annual Disclosure Paralegal](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017266886>) | New York City, NY, United States | Not stated | 2026-12-05 |
+[Download these picks as CSV](jobs.csv)
 
-[Metix AI](https://metix.ai/) · [Report a correction](https://github.com/Metix-AI-Lab/2026-Legal-New-Grad/issues/new)
+[Report a correction](https://github.com/Metix-AI-Lab/2026-Legal-New-Grad/issues/new)
+
+Curated by [Metix AI](https://metix.ai/).
